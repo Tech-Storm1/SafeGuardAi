@@ -1,0 +1,33 @@
+For backend
+
+
+
+cd backend                                                      
+
+.\.venv\Scripts\activate   
+
+python manage.py runserver
+
+
+
+http://127.0.0.1:8000/admin/restrictions/childprofile/
+
+
+
+for desktop client
+
+
+cd desktop_client     
+
+.\.venv\Scripts\Activate.ps1
+
+
+
+python main.py
+ pip install -r requirements.txt
+
+
+
+
+
+cd frontend     
